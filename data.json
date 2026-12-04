@@ -1,21 +1,21 @@
 {
- "updated": "04.12.2026 13:34 МСК",
+ "updated": "04.12.2026 23:28 МСК",
  "stats": {
-  "elo": 1813,
+  "elo": 1819,
   "level": 9,
   "region": "EU",
-  "matches": 1793,
-  "wins": 879,
+  "matches": 1795,
+  "wins": 880,
   "winrate": 49,
   "kd": 1.05,
   "hs": 40,
   "adr": 78.4,
-  "totalKills": 28198,
-  "avgKills": 15.73,
-  "rounds": 39844,
-  "damage": 3123464,
+  "totalKills": 28226,
+  "avgKills": 15.72,
+  "rounds": 39887,
+  "damage": 3126489,
   "longestStreak": 8,
-  "triples": 1444,
+  "triples": 1445,
   "quads": 260,
   "aces": 22,
   "memberSince": "2025-12-30"
@@ -23,7 +23,7 @@
  "maps": [
   {
    "name": "Mirage",
-   "matches": 555,
+   "matches": 556,
    "winrate": 48,
    "kd": 1.07
   },
@@ -35,7 +35,7 @@
   },
   {
    "name": "Ancient",
-   "matches": 223,
+   "matches": 224,
    "winrate": 45,
    "kd": 1.06
   },
@@ -71,6 +71,38 @@
   }
  ],
  "matches": [
+  {
+   "date": "2026-12-04",
+   "map": "Mirage",
+   "res": "W",
+   "score": "13:6",
+   "k": 13,
+   "d": 12,
+   "a": 3,
+   "hs": 23,
+   "adr": 75.9,
+   "elo": 1819,
+   "delta": 29,
+   "k3": 0,
+   "k4": 0,
+   "k5": 0
+  },
+  {
+   "date": "2026-12-04",
+   "map": "Ancient",
+   "res": "L",
+   "score": "11:13",
+   "k": 15,
+   "d": 15,
+   "a": 5,
+   "hs": 53,
+   "adr": 65.9,
+   "elo": 1790,
+   "delta": -23,
+   "k3": 1,
+   "k4": 0,
+   "k5": 0
+  },
   {
    "date": "2026-12-04",
    "map": "Mirage",
@@ -1637,38 +1669,6 @@
    "delta": -25,
    "k3": 1,
    "k4": 0,
-   "k5": 0
-  },
-  {
-   "date": "2026-11-17",
-   "map": "Mirage",
-   "res": "W",
-   "score": "13:6",
-   "k": 18,
-   "d": 13,
-   "a": 8,
-   "hs": 39,
-   "adr": 101.2,
-   "elo": 2033,
-   "delta": 30,
-   "k3": 0,
-   "k4": 0,
-   "k5": 0
-  },
-  {
-   "date": "2026-11-17",
-   "map": "Mirage",
-   "res": "W",
-   "score": "13:7",
-   "k": 18,
-   "d": 9,
-   "a": 2,
-   "hs": 33,
-   "adr": 87.6,
-   "elo": 2003,
-   "delta": 26,
-   "k3": 0,
-   "k4": 1,
    "k5": 0
   }
  ]
