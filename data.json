@@ -1,18 +1,18 @@
 {
- "updated": "29.12.2026 09:23 МСК",
+ "updated": "29.12.2026 19:59 МСК",
  "stats": {
-  "elo": 1971,
+  "elo": 1915,
   "level": 9,
   "region": "EU",
-  "matches": 1871,
+  "matches": 1872,
   "wins": 921,
   "winrate": 49,
   "kd": 1.05,
   "hs": 41,
-  "adr": 78.4,
+  "adr": 78.3,
   "totalKills": 29473,
-  "avgKills": 15.75,
-  "rounds": 41665,
+  "avgKills": 15.74,
+  "rounds": 41686,
   "damage": 3266234,
   "longestStreak": 8,
   "triples": 1500,
@@ -23,7 +23,7 @@
  "maps": [
   {
    "name": "Mirage",
-   "matches": 579,
+   "matches": 580,
    "winrate": 49,
    "kd": 1.07
   },
@@ -71,6 +71,22 @@
   }
  ],
  "matches": [
+  {
+   "date": "2026-12-29",
+   "map": "Mirage",
+   "res": "L",
+   "score": "8:13",
+   "k": 0,
+   "d": 3,
+   "a": 0,
+   "hs": 0,
+   "adr": 0.0,
+   "elo": 1915,
+   "delta": -56,
+   "k3": 0,
+   "k4": 0,
+   "k5": 0
+  },
   {
    "date": "2026-12-28",
    "map": "Ancient",
@@ -1493,22 +1509,6 @@
    "delta": 22,
    "k3": 0,
    "k4": 0,
-   "k5": 0
-  },
-  {
-   "date": "2026-12-02",
-   "map": "Mirage",
-   "res": "L",
-   "score": "11:13",
-   "k": 11,
-   "d": 17,
-   "a": 8,
-   "hs": 27,
-   "adr": 50.7,
-   "elo": 1757,
-   "delta": -26,
-   "k3": 0,
-   "k4": 1,
    "k5": 0
   }
  ]
