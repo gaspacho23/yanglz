@@ -1,22 +1,22 @@
 {
- "updated": "02.01.2027 08:20 МСК",
+ "updated": "02.01.2027 16:14 МСК",
  "stats": {
-  "elo": 1859,
+  "elo": 1887,
   "level": 9,
   "region": "EU",
-  "matches": 1877,
-  "wins": 922,
+  "matches": 1878,
+  "wins": 923,
   "winrate": 49,
   "kd": 1.05,
   "hs": 41,
   "adr": 78.3,
-  "totalKills": 29531,
-  "avgKills": 15.73,
-  "rounds": 41792,
-  "damage": 3273281,
+  "totalKills": 29568,
+  "avgKills": 15.74,
+  "rounds": 41827,
+  "damage": 3277250,
   "longestStreak": 8,
   "triples": 1502,
-  "quads": 269,
+  "quads": 270,
   "aces": 22,
   "memberSince": "2025-12-30"
  },
@@ -29,7 +29,7 @@
   },
   {
    "name": "Dust2",
-   "matches": 580,
+   "matches": 581,
    "winrate": 48,
    "kd": 1.05
   },
@@ -71,6 +71,22 @@
   }
  ],
  "matches": [
+  {
+   "date": "2027-01-02",
+   "map": "Dust2",
+   "res": "W",
+   "score": "19:16",
+   "k": 37,
+   "d": 23,
+   "a": 10,
+   "hs": 41,
+   "adr": 113.4,
+   "elo": 1887,
+   "delta": 28,
+   "k3": 0,
+   "k4": 1,
+   "k5": 0
+  },
   {
    "date": "2027-01-01",
    "map": "Mirage",
@@ -1493,22 +1509,6 @@
    "delta": -23,
    "k3": 0,
    "k4": 1,
-   "k5": 0
-  },
-  {
-   "date": "2026-12-04",
-   "map": "Dust2",
-   "res": "W",
-   "score": "16:14",
-   "k": 20,
-   "d": 24,
-   "a": 12,
-   "hs": 30,
-   "adr": 92.8,
-   "elo": 1776,
-   "delta": 26,
-   "k3": 1,
-   "k4": 0,
    "k5": 0
   }
  ]
